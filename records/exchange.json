@@ -1,0 +1,27 @@
+[
+  {
+    "id": "long-status",
+    "service": "status-feed",
+    "state": "connected",
+    "at": 6
+  },
+  {
+    "id": "long-activity",
+    "service": "activity-feed",
+    "state": "connected",
+    "at": 8
+  },
+  {
+    "id": "partial",
+    "task": "dispatch",
+    "piece": 1,
+    "after_write": true,
+    "receipt": "unknown"
+  },
+  {
+    "id": "unsent",
+    "task": "dispatch",
+    "piece": 2,
+    "after_write": false
+  }
+]

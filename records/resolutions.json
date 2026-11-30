@@ -1,0 +1,38 @@
+[
+  {
+    "id": "status-map",
+    "service": "status-feed",
+    "address": "192.0.2.8",
+    "identity": "status-key",
+    "valid": [
+      0,
+      30
+    ]
+  },
+  {
+    "id": "activity-old",
+    "service": "activity-feed",
+    "address": "192.0.2.8",
+    "identity": "act-old",
+    "valid": [
+      0,
+      12
+    ]
+  },
+  {
+    "id": "activity-new",
+    "service": "activity-feed",
+    "address": "192.0.2.9",
+    "identity": "act-new",
+    "valid": [
+      12,
+      30
+    ]
+  },
+  {
+    "id": "mismatched-proof",
+    "address": "192.0.2.8",
+    "service": "activity-feed",
+    "identity": "status-key"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "health",
+    "program": "health-watch",
+    "service": "status-feed",
+    "category": "heartbeat",
+    "content": "synthetic uptime"
+  },
+  {
+    "id": "dispatch",
+    "program": "dispatch",
+    "service": "activity-feed",
+    "category": "restricted",
+    "content": "synthetic activity details"
+  },
+  {
+    "id": "rules",
+    "allow": [
+      [
+        "health-watch",
+        "status-feed",
+        "heartbeat"
+      ],
+      [
+        "dispatch",
+        "activity-feed",
+        "restricted"
+      ]
+    ]
+  },
+  {
+    "id": "revoke",
+    "program": "dispatch",
+    "at": 14
+  }
+]
