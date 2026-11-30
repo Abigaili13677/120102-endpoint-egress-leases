@@ -6,7 +6,8 @@
     "node": "22.23.4"
   },
   "scripts": {
-    "test": "node --test *.test.cjs",
+    "test": "node --test",
+    "drill": "node cli.cjs drill",
     "inventory": "node inventory.cjs"
   }
 }
